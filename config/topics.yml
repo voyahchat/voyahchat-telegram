@@ -124,7 +124,7 @@ topics:
     topicId: 8975
     pinned: data/pinned/service-repair.md
     botPinnedId: 1514448
-    contentHash: c2a50eb590465c53d4537c3f3cae49ba75fc22e5e71248fe67e3cdef9937dd30
+    contentHash: fce1999078bb08f6486f9b2fd59e50eefd49158bb2172009d6b93e75453029f4
   - title: Приложения для Free, Dreamer, Passion
     slug: software
     topicId: 558068
