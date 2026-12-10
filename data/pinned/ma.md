@@ -10,6 +10,9 @@
 [t.me/voyahchat/177128/1245088](https://t.me/voyahchat/177128/1245088)
 [t.me/voyahchat/177128/1252848](https://t.me/voyahchat/177128/1252848)
 
+**Русифицированная версия приложения Lantu для Android**
+[t.me/voyahchat/177128/1722877](https://t.me/voyahchat/177128/1722877)
+
 **Регистрация в WeChat без QR-кода**
 [t.me/voyahchat/177128/751613](https://t.me/voyahchat/177128/751613)
 
