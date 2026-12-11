@@ -22,7 +22,8 @@ on:
 
 concurrency:
   group: sync-pinned-${{ github.ref }}
-  cancel-in-progress: true
+  # Let the active sync save any message IDs it has already published.
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -35,6 +36,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          # A re-run keeps the original event SHA. Sync the current branch contents.
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Setup Node.js
@@ -73,12 +76,41 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet config/topics.yml; then
+          if git diff --quiet -- config/topics.yml; then
             echo "No changes to config/topics.yml"
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add config/topics.yml
-            git commit -m "chore: update bot pinned IDs [skip ci]"
-            git push
+            exit 0
           fi
+
+          branch_ref=$(git symbolic-ref HEAD)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- config/topics.yml
+          git commit -m "chore: update bot pinned IDs [skip ci]"
+
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:$branch_ref"; then
+              exit 0
+            fi
+
+            git fetch --no-tags origin "$branch_ref"
+            if git merge-base --is-ancestor FETCH_HEAD HEAD; then
+              exit 1
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::warning::Branch kept changing during sync. Unpublished changes are shown below."
+              break
+            fi
+
+            # Replay only the generated commit onto the new tip.
+            if ! git rebase --onto FETCH_HEAD HEAD^; then
+              test -n "$(git ls-files --unmerged -- config/topics.yml)" || exit 1
+              git rebase --abort
+              echo "::warning::Concurrent topics.yml conflict. Kept remote values. Unpublished changes are shown below."
+              break
+            fi
+            if [ "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" ]; then
+              echo "Changes already present upstream"
+              exit 0
+            fi
+          done
+          git show --format= HEAD -- config/topics.yml
