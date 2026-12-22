@@ -32,4 +32,4 @@
 [t.me/voyahchat/1436335/1727970](https://t.me/voyahchat/1436335/1727970)
 
 **Впайка выносного SIM-слота и USB-Box кабеля в блок T-BOX**
-[t.me/voyahchat/1436335/1730715](https://t.me/voyahchat/1436335/1730715)
+[t.me/voyahchat/1436335/1732693](https://t.me/voyahchat/1436335/1732693)
