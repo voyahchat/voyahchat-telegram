@@ -183,6 +183,8 @@ topics:
     slug: password
     topicId: 250819
     pinned: data/pinned/password.md
+    botPinnedId: 1733735
+    contentHash: 59636a885607e3dd2ba9c417ba16c7808e6470636d50a0453a4bd156b417e6d8
   - title: FAQ | ЧаВо | Частые вопросы и ответы
     slug: faq
     topicId: 32898
