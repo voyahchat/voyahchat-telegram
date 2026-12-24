@@ -179,6 +179,10 @@ topics:
     pinned: data/pinned/rules.md
     botPinnedId: 1514500
     contentHash: 38b70681673a87d5c72eeaa3e7c8aa9c5e78d7a804919e997fbe19dbce940218
+  - title: Пароль инженерного меню
+    slug: password
+    topicId: 250819
+    pinned: data/pinned/password.md
   - title: FAQ | ЧаВо | Частые вопросы и ответы
     slug: faq
     topicId: 32898
