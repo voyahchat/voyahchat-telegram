@@ -57,7 +57,7 @@ topics:
     slug: encars
     topicId: 19041
     pinned: data/pinned/encars.md
-    botPinnedId: 1471297
+    botPinnedId: 1734461
     contentHash: 53d23348382c733f62fb5dd7b923c0170db71e12c5b372f9d77353b90a3fbff7
   - title: Тюнинг | Детейлинг | Уход
     slug: tuning-detailing
@@ -220,4 +220,4 @@ topics:
         - kz
       - - encars
     botPinnedId: 1514528
-    contentHash: ed03aa874233b03e462a88f5a59cd4d992e5380fb538554cae15e50d81cd45c9
+    contentHash: a3f8540a006c462ac4a87d927ca81861150bb5b9ae1abbf50f0e087af88e9de6
