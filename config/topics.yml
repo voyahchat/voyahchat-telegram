@@ -53,12 +53,6 @@ topics:
     pinned: data/pinned/cunba.md
     botPinnedId: 1471292
     contentHash: 97c798efa816b5618ea989922d83c2d2cef34f5186694469a9d83a7b78cb27ed
-  - title: Компания E.N.Cars, заказ авто, сервис, запчасти
-    slug: encars
-    topicId: 19041
-    pinned: data/pinned/encars.md
-    botPinnedId: 1734461
-    contentHash: 53d23348382c733f62fb5dd7b923c0170db71e12c5b372f9d77353b90a3fbff7
   - title: Тюнинг | Детейлинг | Уход
     slug: tuning-detailing
     topicId: 44996
