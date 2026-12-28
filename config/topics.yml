@@ -100,7 +100,7 @@ topics:
     topicId: 792213
     pinned: data/pinned/remote-control.md
     botPinnedId: 1668801
-    contentHash: ccb03d3cce0a9b2dd737e8b8a3f331758429f9cb23b743249dd05bde62288b9e
+    contentHash: c254498fae831a3d5e26dc192aac222077c85984b0bd6ddf55005df112ecc8bb
   - title: Флудилка
     slug: flood
     topicId: 1
