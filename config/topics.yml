@@ -76,17 +76,19 @@ topics:
     topicId: 1101631
     pinned: data/pinned/taishan.md
     botPinnedId: 1663642
-    contentHash: 2a5d392dd971523026d9a456dea79c517bce422cd0ca73fd3ebf812622da0057
+    contentHash: b2e91267714b67505f9cda6e252d3d621f1f7393083a789682c2b3a683dfb211
   - title: Taishan X8 КИТАЙ
     slug: taishan-x8
     topicId: 1436335
     pinned: data/pinned/taishan-x8.md
     botPinnedId: 1683214
-    contentHash: 0c04d97f806165da79bcee1614774009d3f026b0db61e12da8fbb21450d4154e
+    contentHash: 74c2aa8f4a67ee2920da985bbfe6acb8c3a013f1683569c922f6c6f2395cbdf2
   - title: Taishan ОД
     slug: taishan-russia
     topicId: 1736512
     pinned: data/pinned/taishan-russia.md
+    botPinnedId: 1736518
+    contentHash: 4323f63cd0eb2ddb606e0bca765694c152106107f0daf3ce8786b22fb94db9ee
   - title: Passion
     slug: passion
     topicId: 72117
@@ -218,4 +220,4 @@ topics:
         - kz
       - - encars
     botPinnedId: 1514528
-    contentHash: 7b297aeb2de0254c463b4b9cdb6c8b70b5e4cf6e47f7aa73a59b4f5c29462935
+    contentHash: ff83af143b7488c068abc306d8e3dd8d5f5a9b0d3dad93ba4f4d4f526e03f2c1
