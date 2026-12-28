@@ -14,3 +14,6 @@
 
 **Remote Private Control** — удалённое управление Voyah Free 2024-2025 через оригинальный TBOX
 [t.me/voyahchat/792213/1523674](https://t.me/voyahchat/792213/1523674)
+
+**Компактный виджет для Android и пульт для часов на Wear OS поверх телематики ТехноТрек**
+[t.me/voyahchat/792213/1736374](https://t.me/voyahchat/792213/1736374)
