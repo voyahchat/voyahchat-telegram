@@ -71,18 +71,22 @@ topics:
     pinned: data/pinned/tyres.md
     botPinnedId: 1514438
     contentHash: 90356a0221b89cf8807548cd748ce2ba3a48d421f1dc8b994a106dc4eb6c3a88
-  - title: Taishan
+  - title: Taishan КИТАЙ
     slug: taishan
     topicId: 1101631
     pinned: data/pinned/taishan.md
     botPinnedId: 1663642
     contentHash: 2a5d392dd971523026d9a456dea79c517bce422cd0ca73fd3ebf812622da0057
-  - title: Taishan X8
+  - title: Taishan X8 КИТАЙ
     slug: taishan-x8
     topicId: 1436335
     pinned: data/pinned/taishan-x8.md
     botPinnedId: 1683214
     contentHash: 0c04d97f806165da79bcee1614774009d3f026b0db61e12da8fbb21450d4154e
+  - title: Taishan ОД
+    slug: taishan-russia
+    topicId: 1101631
+    pinned: data/pinned/taishan-russia.md
   - title: Passion
     slug: passion
     topicId: 72117
