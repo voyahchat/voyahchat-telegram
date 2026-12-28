@@ -97,6 +97,9 @@
 **Apple Music**
 [t.me/voyahchat/558068/988950](https://t.me/voyahchat/558068/988950)
 
+**VoyahPerf — на правый экран**
+[t.me/voyahchat/558068/1736106](https://t.me/voyahchat/558068/1736106)
+
 **Qzey** — часы на весь экран
 [t.me/voyahchat/558068/649064](https://t.me/voyahchat/558068/649064)
 
